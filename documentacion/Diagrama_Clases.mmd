@@ -1,0 +1,50 @@
+classDiagram
+    ControladorSesion *-- VistaInicioSesion
+    ControladorSesion *-- UsuarioDAO
+    ControladorSesion ..> VentanaPrincipal
+    UsuarioDAO ..> Usuario
+    VentanaPrincipal o-- Usuario : sesión
+    VentanaPrincipal *-- ProductoDAO
+    ProductoDAO ..> Producto
+    VentanaPrincipal ..> VentanaMovimientos
+    VentanaMovimientos *-- MovimientoDAO
+    MovimientoDAO ..> MovimientoStock
+    MovimientoStock o-- Producto
+    MovimientoStock <|-- EntradaStock
+    MovimientoStock <|-- SalidaStock
+    VentanaPrincipal ..> VentanaReportes
+    VentanaReportes ..> ReporteInventario
+    VentanaPrincipal ..> VentanaProveedores
+    VentanaPrincipal ..> VentanaVentas
+    VentanaVentas *-- VentaDAO
+    VentanaVentas ..> DialogoCobro
+    DialogoCobro ..> CobroVenta
+    CobroVenta *-- ClienteVenta
+    CobroVenta ..> MedioPago
+    Venta o-- CobroVenta
+    Venta o-- AnulacionVenta
+    VentanaVentas *-- PanelResumenVentas
+    PanelResumenVentas *-- ReporteVentas
+    VentaDAO ..> Venta
+    VentaDAO ..> DetalleVenta
+    VentaDAO *-- MovimientoDAO : misma transacción
+    VentanaProveedores *-- ProveedorDAO
+    ProveedorDAO ..> Proveedor
+    ProveedorDAO ..|> AutoCloseable
+    class MovimientoStock {
+        <<abstract>>
+        +cambio() int
+        +tipo() String
+    }
+    class Producto {
+        +calcularValorTotal() double
+        +tieneStockBajo() boolean
+        +tieneStockBajo(limite) boolean
+    }
+    class Usuario {
+        +puedeEditar() boolean
+    }
+    class AutoCloseable {
+        <<interface>>
+        +close()
+    }

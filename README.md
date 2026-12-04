@@ -25,8 +25,9 @@ El acceso `ejecutar.cmd` usa `inventario.db`, un archivo distinto para el trabaj
 
 ## Material del corte 3
 
-- [Informe final en PDF](documentacion/Informe_Final_Corte_3.pdf) con características, estructura, capturas y diagrama.
-- [Texto editable del informe](documentacion/Informe_Final_Proyecto.md).
+- [Informe final en PDF](documentacion/Informe_Papeleria_Corte3_Actualizado_APA7.pdf) con características, estructura, capturas y diagrama.
+- [Diapositivas de sustentación](documentacion/Sustentacion_Papeleria_Corte3_Actualizada.pptx).
+- [Resumen técnico en Markdown](documentacion/Informe_Final_Proyecto.md).
 - [Guía para la sustentación](documentacion/Sustentacion_Final.md) con recorrido, resultados esperados y preguntas de POO.
 - [Mapa del temario al código](documentacion/Temario_Classroom.md) y diagramas [ER](documentacion/Diagrama_ER.png) y [UML](documentacion/Diagrama_Clases.png).
 - [Evidencia de pruebas](documentacion/Resultado_Pruebas.txt). En PowerShell puedes repetir las pruebas de datos con `powershell -NoProfile -ExecutionPolicy Bypass -File pruebas.ps1`. Después, para repetir el ensayo automatizado de Swing, ejecuta `java -cp 'dist/inventario-papeleria.jar;target/test-classes;lib/*' edu.uts.inventario.ProbarSustentacion`.

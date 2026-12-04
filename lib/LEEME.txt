@@ -1,0 +1,6 @@
+Controlador SQLite JDBC 3.53.4.0 de Xerial, copiado de la dependencia Maven del proyecto original.
+Las licencias y avisos incluidos en el JAR se conservan en el propio archivo y en licencias/.
+No es codigo escrito por el estudiante.
+
+JPA de proveedores: EclipseLink 4.0.2, Jakarta Persistence 3.1.0 y Jakarta Transaction 2.0.1.
+Estos JAR se obtuvieron de Maven Central. Cada JAR conserva su licencia y avisos y las copias estan en licencias/.

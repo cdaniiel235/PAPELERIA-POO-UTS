@@ -1,0 +1,65 @@
+OK 1 - Carga inicial de 12 productos
+OK 2 - Inicio repetido sin duplicados
+OK 3 - 220 unidades de ejemplo
+OK 4 - Valor inicial 841500 COP
+OK 5 - Cuatro productos con stock bajo
+OK 6 - Crear y consultar nombre con comilla
+OK 7 - Actualizar todos los datos
+OK 8 - Persistencia al reconectar
+OK 9 - Eliminar producto
+OK 10 - Detectar eliminacion de registro inexistente
+OK 11 - Validacion: El nombre debe tener entre 1 y 100 caracteres.
+OK 12 - Validacion: El precio debe estar entre 0 y 1000000000.
+OK 13 - Validacion: El precio debe estar entre 0 y 1000000000.
+OK 14 - Validacion: El precio debe estar entre 0 y 1000000000.
+OK 15 - Validacion: La cantidad no puede ser negativa.
+OK 16 - Validacion: Selecciona una categoria valida.
+OK 17 - Validacion: El nombre debe tener entre 1 y 100 caracteres.
+OK 18 - Validacion: El precio debe estar entre 0 y 1000000000.
+OK 19 - Clave foranea impide categoria inexistente
+OK 20 - Los ejemplos no reaparecen al vaciar el inventario
+RESULTADO: 20 comprobaciones correctas.
+OK - Login del administrador
+OK - Login de la cuenta de consulta
+OK - Rechazo de contrase�a incorrecta
+OK - Entrada de 7 unidades con saldo de 32
+OK - Salida de 7 unidades con saldo de 25
+OK - Salida rechazada sin cambios en stock ni historial
+OK - Cuenta de consulta sin permiso de escritura
+OK - Rollback si falla la escritura en el historial
+OK - Reporte agrupado con 220 unidades
+OK - Reporte con categor�a, umbral y exclusi�n de agotados
+OK - CSV con los datos del filtro
+[EL Warning]: 2026-11-29 23:37:02.017--Java SE '25' is not fully supported yet. Report this error to the EclipseLink open source project. (There is no English translation for this message.)
+OK - JPA crea y consulta un proveedor en SQLite
+OK - JPA actualiza el proveedor
+OK - JPA conserva el proveedor al reabrir
+OK - JPA elimina el proveedor
+OK - El historial conserva el nombre al eliminar el producto
+OK - Rechaza cuenta de consulta, carrito vac�o y l�neas repetidas
+OK - Falta de stock en la segunda l�nea revierte toda la venta
+OK - Guarda encabezado con el vendedor y el total de $16.600
+OK - Guarda los dos detalles al precio confirmado
+OK - Descuenta ambos productos
+OK - Registra las salidas enlazadas por n�mero de venta
+OK - Un cambio posterior de precio exige volver a agregar el producto
+OK - Calcula con centavos exactos al vender tres unidades de $1.300,10
+OK - Conserva nombre y precio hist�rico despu�s de eliminar el producto
+OK - Descuento del 10% y cambio exactos en centavos
+OK - Guarda y recupera cliente, medio, descuento y efectivo
+OK - El comprobante incluye los importes y evita exponer el correo
+OK - Venta a consumidor final por Nequi con referencia
+OK - Rechaza efectivo insuficiente
+OK - Rechaza descuento superior al 100%
+OK - Valida el nombre si se ingresan datos del cliente
+OK - Ventas anteriores siguen visibles sin inventar medios de pago
+OK - Rechaza anulaci�n sin permisos o sin motivo
+OK - La anulaci�n conserva el motivo, el usuario, el importe original y las l�neas
+OK - Restituye solo los productos de la venta anulada y registra dos entradas
+OK - Impide devolver las unidades dos veces
+OK - El comprobante identifica la anulaci�n
+OK - Agrupa por medio y excluye del total los importes anulados
+OK - El rango incluye las fechas indicadas y separa periodos
+OK - Si falta un producto en el cat�logo, la anulaci�n revierte las entradas parciales
+OK - Sustentacion en Swing: foco, filtro, guardar, actualizar, reabrir, cancelar y confirmar borrado.
+OK - Swing de ventas: carrito, cobro, historial, anulacion, devolucion de stock y resumen.

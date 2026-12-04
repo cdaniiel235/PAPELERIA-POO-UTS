@@ -1,0 +1,75 @@
+erDiagram
+    CATEGORIAS ||--o{ PRODUCTOS : clasifica
+    PRODUCTOS o|--o{ MOVIMIENTOS : conserva_historial
+    USUARIOS ||--o{ MOVIMIENTOS : registra
+    USUARIOS ||--o{ VENTAS : confirma
+    VENTAS ||--|{ DETALLE_VENTA : contiene
+    VENTAS ||--o| VENTA_COBRO : registra
+    VENTAS ||--o| VENTA_ANULACION : permite
+    USUARIOS ||--o{ VENTA_ANULACION : autoriza
+    PRODUCTOS o|--o{ DETALLE_VENTA : se_vende
+    CATEGORIAS {
+        int id PK
+        string nombre UK
+    }
+    PRODUCTOS {
+        int id PK
+        text nombre
+        real precio
+        int cantidad
+        int categoria_id FK
+    }
+    USUARIOS {
+        text nombre PK
+        text sal
+        text hash
+        text rol
+    }
+    MOVIMIENTOS {
+        int id PK
+        int producto_id FK
+        text producto
+        text tipo
+        int cantidad
+        int saldo
+        text nota
+        text usuario FK
+        text fecha
+    }
+    PROVEEDORES {
+        text codigo PK
+        text nombre
+        text contacto
+    }
+    VENTAS {
+        int id PK
+        text vendedor FK
+        text fecha
+        int total_centavos
+    }
+    DETALLE_VENTA {
+        int id PK
+        int venta_id FK
+        int producto_id FK
+        text producto
+        int cantidad
+        int precio_centavos
+    }
+    VENTA_COBRO {
+        int venta_id PK,FK
+        text cliente_nombre
+        text cliente_documento
+        text cliente_telefono
+        text cliente_correo
+        text medio
+        int subtotal_centavos
+        int descuento_puntos
+        int recibido_centavos
+        text referencia
+    }
+    VENTA_ANULACION {
+        int venta_id PK,FK
+        text usuario FK
+        text motivo
+        text fecha
+    }

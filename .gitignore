@@ -1,0 +1,6 @@
+target/
+inventario.db
+inventario.db-*
+inventario_demo.db
+inventario_demo.db-*
+*.log
